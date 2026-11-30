@@ -1,4 +1,4 @@
-# saltcorn-erechnung 2.0.0
+# saltcorn-erechnung 2.1.0
 
 Generisches Saltcorn-Plugin zum Auslesen von Rechnungsdateien aus einem Dateifeld:
 
@@ -23,5 +23,9 @@ Texterkennung an/aus, maximale Seitenzahl je Scan (Standard 3).
 - API `erkennen({name, mime, buffer})`, `erkennenDatei(ref)` für andere Plugins (genutzt von saltcorn-invoicedesk).
 
 Hinweis: Die Textauswertung von PDFs und Scans liefert Vorschläge; Pflichtprüfung und Klärung erfolgen im aufrufenden Workflow. Strukturierte E-Rechnungen haben Vorrang.
+
+## Änderungen
+
+- 2.1.0: Steuerermittlung überarbeitet (E-Rechnung: Steuersumme bzw. Aufschlüsselung je Satz; PDF/Scan: ausgewiesene MwSt.-/USt.-Zeilen, mehrere Sätze, deutsche und englische Zahlenschreibweise, sonst Brutto − Netto). Lesefassung im deutschen Zahlenformat.
 
 Lizenz: MIT
